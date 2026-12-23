@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return Auth::check()
-        ? redirect()->route('tasks.show')
+        ? redirect()->route('tasks.index')
         : redirect()->route('login');
 })->name('home');
 
